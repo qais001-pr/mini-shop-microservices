@@ -22,19 +22,21 @@ connectDB();
 
 
 // Health
+app.get("/", (req,res) => {
+    res.json({
+        success: true,
+        message: "Product Service is Running!!!..."
+    })
+})
 
-app.get("/", (req, res) => {
+app.get("/health", (req, res) => {
 
     res.json({
         success: true,
-        service: "product-service",
-        message: "Product service is running"
+        message: "Product Service is healthy!!!..."
     });
 
 });
-
-
-// Product routes
 
 app.use(
     "/api/products",
@@ -45,7 +47,7 @@ app.use(
 const PORT = process.env.PORT || 4000;
 
 
-app.listen(PORT,'0.0.0.0', () => {
+app.listen(PORT, '0.0.0.0', () => {
 
     console.log(
         `Product service running on port ${PORT}`

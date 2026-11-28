@@ -16,11 +16,18 @@ app.use(
     adminRoutes
 );
 
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "User service is running!!!..."
+    });
+});
+
 
 app.get("/health", (req, res) => {
     res.json({
-        status: "ok",
-        service: "user-service"
+        success: true,
+        message: "User Service is healthy!!!..."
     });
 });
 
