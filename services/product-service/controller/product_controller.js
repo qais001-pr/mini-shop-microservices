@@ -150,10 +150,9 @@ const getProduct = async (req, res) => {
         });
 
     } catch (error) {
-
         res.status(500).json({
             success: false,
-            message: "Failed to fetch product"
+            message: `${error.message}Failed to fetch product`
         });
     }
 };

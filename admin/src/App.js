@@ -14,7 +14,7 @@ function App() {
       <Routes>
 
         {/* Public Route */}
-        <Route path="/" element={<Login />} />
+        <Route path="/admin" element={<Login />} />
 
         {/* Protected Routes */}
         <Route
