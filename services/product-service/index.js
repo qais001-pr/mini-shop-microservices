@@ -15,19 +15,7 @@ app.use(cors());
 
 app.use(express.json());
 
-
-// Database
-
 connectDB();
-
-
-// Health
-app.get("/", (req,res) => {
-    res.json({
-        success: true,
-        message: "Product Service is Running!!!..."
-    })
-})
 
 app.get("/health", (req, res) => {
 
